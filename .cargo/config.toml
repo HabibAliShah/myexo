@@ -1,0 +1,6 @@
+[build]
+target = "x86_64-unknown-none"
+
+[target.x86_64-unknown-none]
+# pass our linker script to the linker
+rustflags = ["-C", "link-arg=-Tlinker.ld"]

@@ -1,0 +1,10 @@
+# Rust build output
+/target/
+/Cargo.lock
+
+# Boot images
+**/bootimage-*.bin
+
+# Editor cruft
+*.swp
+.DS_Store
